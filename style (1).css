@@ -1,0 +1,641 @@
+
+:root {
+    --gold: #F3B73E;
+    --gold-hover: #d99f2b;
+    --dark-bg: #111111;
+    --darker-bg: #080808;
+    --light-bg: #FAF8F5;
+    --text-light: #FFFFFF;
+    --text-muted: #B0B0B0;
+    --text-dark: #1E1E1E;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* corp de la page */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--light-bg);
+    color: var(--text-dark);
+    overflow-x: hidden;
+}
+
+/* emplacement et horaire */
+.top-bar {
+    background-color: var(--darker-bg);
+    color: var(--text-light);
+    font-size: 0.85rem;
+    padding: 10px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #222;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.top-bar-left, .top-bar-right {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.divider {
+    color: #444;
+}
+
+.social-icons a {
+    color: var(--gold);
+    text-decoration: none;
+    font-weight: bold;
+    margin-left: 10px;
+    font-size: 0.8rem;
+}
+
+/* barre de navigation */
+header {
+    background-color: var(--dark-bg);
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+}
+/* nom du resto */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+}
+
+/* icone */
+.logo-icon {
+    font-size: 1.8rem;
+    color: #ffff;
+}
+
+.logo-text h1 {
+    font-family: Georgia, 'Times New Roman', serif;
+    color: var(--gold);
+    font-size: 1.7rem;
+    line-height: 1;
+}
+
+.logo-text span {
+    color: var(--text-light);
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+/* cache le checkbox */
+.menu-check{
+    display: none;
+}
+
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    color: var(--gold);
+    font-size: 1.5rem;
+    cursor: pointer;
+    user-select: none;
+}
+
+/* responsive */
+@media (max-width: 900px) {
+    .menu-toggle{
+        display: block;
+    }
+    .main-nav{
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 1rem;
+        z-index: 100;
+    }   
+    .menu-check:checked ~ .main-nav{
+        display: flex;
+    }
+}
+
+/* les liens */
+nav a {
+    color: var(--text-light);
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 500;
+    padding: 8px 16px;
+    border-radius: 20px;
+    transition: all 0.3s;
+}
+
+/*  */
+nav a:hover, nav a.active {
+    background-color: var(--gold);
+    color: var(--darker-bg);
+    font-weight: 600;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.cart-btn {
+    background: #222;
+    color: var(--gold);
+    border: 1px solid var(--gold);
+    padding: 10px 16px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.3s;
+}
+
+.cart-btn:hover {
+    background: var(--gold);
+    color: var(--darker-bg);
+}
+
+.btn-gold {
+    background-color: var(--gold);
+    color: var(--darker-bg);
+    padding: 10px 22px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: background 0.3s, transform 0.2s;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-gold:hover {
+    background-color: var(--gold-hover);
+    transform: translateY(-2px);
+}
+
+.full-width {
+    width: 100%;
+    justify-content: center;
+}
+
+/* contenu principal */
+.menu-hero {
+    background: radial-gradient(circle at center, #261C10 0%, #0D0D0D 100%);
+    padding: 65px 5%;
+    text-align: center;
+    color: var(--text-light);
+}
+
+/* présentation */
+.menu-hero .script-title {
+    font-family: 'Brush Script MT', Georgia, cursive;
+    font-style: italic;
+    color: var(--gold);
+    font-size: 2.3rem;
+    display: block;
+    margin-bottom: 5px;
+}
+
+/* titre */
+.menu-hero h2 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 3rem;
+    color: var(--text-light);
+    margin-bottom: 12px;
+}
+
+.menu-hero p {
+    color: #DDD;
+    max-width: 650px;
+    margin: 0 auto;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+/* présentation en détails */
+.features-bar {
+    background-color: var(--darker-bg);
+    color: var(--text-light);
+    padding: 22px 5%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    border-bottom: 3px solid var(--gold);
+}
+
+.feature-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    border-right: 1px solid #2A2A2A;
+    padding: 5px 15px;
+}
+
+.feature-item:last-child {
+    border-right: none;
+}
+
+.feature-icon {
+    font-size: 1.7rem;
+}
+
+.feature-item h4 {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--text-light);
+}
+
+.feature-item span {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+}
+
+/* section des bouton */
+.menu-controls {
+    max-width: 1300px;
+    margin: 45px auto 25px;
+    padding: 0 5%;
+    text-align: center;
+}
+
+.section-heading {
+    margin-bottom: 25px;
+}
+
+.section-heading h3 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 2.2rem;
+    color: var(--dark-bg);
+}
+
+.section-heading p {
+    color: #666;
+    font-size: 0.95rem;
+}
+
+.controls-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.search-box {
+    position: relative;
+    width: 100%;
+    max-width: 480px;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 13px 20px 13px 45px;
+    border-radius: 30px;
+    border: 2px solid #E0E0E0;
+    font-size: 0.95rem;
+    outline: none;
+    transition: border-color 0.3s;
+    background: #FFF;
+}
+
+.search-box input:focus {
+    border-color: var(--gold);
+}
+
+.search-icon {
+    position: absolute;
+    left: 18px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.filter-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+
+.filter-btn {
+    background-color: #FFF;
+    color: var(--text-dark);
+    border: 2px solid #E5E5E5;
+    padding: 10px 22px;
+    border-radius: 30px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+.filter-btn a{
+    text-decoration: none;
+    color: var(--gold);
+}
+
+.filter-btn:hover, .filter-btn.active {
+    background-color: var(--dark-bg);
+    color: var(--gold);
+    border-color: var(--dark-bg);
+}
+
+
+/* section de plats */
+.menu-container {
+    max-width: 1350px;
+    margin: 50px;
+    padding: 40px;
+    border-radius: 28px;
+    background-color: white;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+    gap: 28px;
+    
+}
+
+.dish-card {
+    background: #FFFFFF;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #EFEFEF;
+}
+
+.dish-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 30px rgba(0,0,0,0.14);
+}
+
+.dish-img-wrapper {
+    position: relative;
+    height: 205px;
+    overflow: hidden;
+}
+
+.dish-img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.dish-card:hover .dish-img-wrapper img {
+    transform: scale(1.06);
+}
+
+.category-badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background-color: rgba(17, 17, 17, 0.88);
+    color: var(--gold);
+    font-size: 0.72rem;
+    font-weight: 600;
+    padding: 5px 12px;
+    border-radius: 20px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.price-tag {
+    position: absolute;
+    bottom: 12px;
+    right: 12px;
+    background-color: var(--gold);
+    color: var(--darker-bg);
+    font-weight: 700;
+    font-size: 1.05rem;
+    padding: 5px 14px;
+    border-radius: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.dish-info {
+    padding: 20px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.dish-info h3 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 1.2rem;
+    color: var(--dark-bg);
+    margin-bottom: 8px;
+}
+
+.dish-info p {
+    font-size: 0.87rem;
+    color: #666;
+    line-height: 1.5;
+    margin-bottom: 18px;
+}
+
+.order-btn {
+    width: 100%;
+    background-color: var(--dark-bg);
+    color: var(--text-light);
+    border: none;
+    padding: 11px;
+    border-radius: 10px;
+    font-weight: 500;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: background 0.3s, color 0.3s;
+}
+
+.order-btn:hover {
+    background-color: var(--gold);
+    color: var(--darker-bg);
+    font-weight: 600;
+}
+
+/* commande */
+.cart-modal {
+    position: fixed;
+    top: 0;
+    right: -400px;
+    width: 100%;
+    max-width: 380px;
+    height: 100vh;
+    background: var(--dark-bg);
+    color: var(--text-light);
+    z-index: 2000;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: right 0.4s ease;
+    box-shadow: -5px 0 25px rgba(0,0,0,0.6);
+    border-left: 2px solid var(--gold);
+}
+
+.cart-modal.open {
+    right: 0;
+}
+
+.cart-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #333;
+    padding-bottom: 15px;
+}
+
+.cart-header h3 {
+    font-family: Georgia, 'Times New Roman', serif;
+    color: var(--gold);
+    font-size: 1.5rem;
+}
+/* 
+.close-cart {
+    background: none;
+    border: none;
+    color: #FFF;
+    font-size: 1.8rem;
+    cursor: pointer;
+} */
+
+.cart-items {
+    flex-grow: 1;
+    overflow-y: auto;
+    margin: 20px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    background: #1C1C1C;
+    padding: 12px;
+    border-radius: 10px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.empty-cart-msg {
+    color: #888;
+    text-align: center;
+    margin-top: 30px;
+}
+/* 
+.cart-item-title {
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.cart-item-price {
+    color: var(--gold);
+    font-size: 0.85rem;
+} */
+
+/* .remove-item {
+    background: none;
+    border: none;
+    color: #ff5252;
+    cursor: pointer;
+    font-size: 1.1rem;
+    font-weight: bold;
+} */
+
+.cart-footer {
+    border-top: 1px solid #333;
+    padding-top: 15px;
+}
+
+.cart-total {
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: var(--gold);
+}
+
+
+/* footer */
+.cta-banner {
+    background-color: var(--dark-bg);
+    color: var(--text-light);
+    padding: 50px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    border-top: 4px solid var(--gold);
+}
+
+.cta-text h3 {
+    font-family: 'Brush Script MT', Georgia, cursive;
+    font-style: italic;
+    color: var(--gold);
+    font-size: 2.5rem;
+}
+
+.cta-text p {
+    color: #CCC;
+}
+
+#toast {
+    visibility: hidden;
+    min-width: 280px;
+    background-color: var(--dark-bg);
+    color: var(--gold);
+    text-align: center;
+    border-radius: 30px;
+    padding: 14px 24px;
+    position: fixed;
+    z-index: 3000;
+    bottom: 30px;
+    left: 30px;
+    font-weight: 500;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+    border: 1px solid var(--gold);
+}
+
+#toast.show {
+    visibility: visible;
+    animation: fadein 0.4s, fadeout 0.4s 2.6s;
+}
+
+@keyframes fadein { from {bottom: 0; opacity: 0;} to {bottom: 30px; opacity: 1;} }
+@keyframes fadeout { from {bottom: 30px; opacity: 1;} to {bottom: 0; opacity: 0;} }
+
+@media (max-width: 950px) {
+    nav ul { display: none; }
+    .feature-item { border-right: none; border-bottom: 1px solid #222; padding-bottom: 12px; }
+    .menu-hero h2 { font-size: 2.3rem; }
+}

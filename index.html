@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pamoja Restaurant — saveurs du monde, chaleur africaine.">
+  <title>Pamoja Restaurant | Saveurs du monde</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&family=Great+Vibes&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+  <header>
+    <div class="nav-wrap">
+      <a class="brand" href="#accueil">
+        <span class="brand-icon">&#127869;</span>
+        <span class="brand-name">Pamoja<small>Restaurant</small></span>
+      </a>
+
+      <!-- menu hamburger -->
+      <input type="checkbox" id="menuToggle" class="menu-check">
+      <label for="menuToggle" class="menu-toggle" arial-label="Ouvrir le menu">&#9776</label>
+
+      <nav class="main-nav" id="mainNav">
+        <div>
+          <a class="active" href="#accueil">Accueil</a>
+          <a href="/menu.html">Notre Menu</a>
+          <a href="#apropos">À propos</a>
+          <a href="#services">Nos Services</a>
+          <a href="#galerie">Galerie</a>
+          <a href="#avis">Avis</a>
+          <a href="#contact">Contact</a>
+          <!-- reserver une table -->
+          <a href="#reservation">Réserver une table</a>
+        </div>
+
+
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="accueil">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="script welcome">Bienvenue chez</p>
+        <div class="hero-logo">
+          <span class="chef-hat">&#129379;</span>
+          <h1>Pamoja</h1>
+          <div class="restaurant-word">Restaurant</div>
+        </div>
+        <p class="tagline">« Saveurs du monde, chaleur africaine »</p>
+        <p class="hero-description">Découvrez une expérience culinaire unique, alliant<br class="desktop-only">
+          la richesse des plats africains et internationaux.</p>
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="/menu.html">🍴 Voir notre menu <span>&#8594;</span></a>
+          <a class="btn btn-outline" href="#apropos"><span class="play">&#9654;</span> Découvrir notre restaurant</a>
+        </div>
+      </div>
+      <div class="hero-dish" role="img" aria-label="Assiette de riz, grillades et bananes plantain">
+
+        <img src="photo/IMG-20261122-WA0044.jpg" alt="">
+      </div>
+    </section>
+
+    <section class="benefits" id="services">
+      <div class="benefit"><span class="benefit-icon">&#127869;</span>
+        <div><strong>Plats variés</strong><small>Africains & internationaux</small></div>
+      </div>
+      <div class="benefit"><span class="benefit-icon">&#10004;</span>
+        <div><strong>Qualité garantie</strong><small>Fraîcheur et goût unique</small></div>
+      </div>
+      <div class="benefit"><span class="benefit-icon">&#127860;</span>
+        <div><strong>Cadre agréable</strong><small>Convivial et moderne</small></div>
+      </div>
+      <div class="benefit"><span class="benefit-icon">&#11088;</span>
+        <div><strong>Service exceptionnel</strong><small>Avec sourire</small></div>
+      </div>
+    </section>
+
+
+    <!-- galérie des plats -->
+    <section class="universe section" id="menu">
+      <div class="section-heading">
+        <span></span>
+        <div>
+          <h2>Notre univers</h2>
+          <p>Une cuisine riche et variée pour tous les goûts !</p>
+        </div><span></span>
+      </div>
+      <div class="universe-layout">
+        <div class="food-grid" id="galerie">
+          <a class="food-card" href="menu.html#Rafrechisement">
+            <img src="photo/IMG-20261122-WA0060 (1).jpg" alt="Plat de cuisine africaine">
+            <span><b>&#127757;</b> Cuisine africaine</span>
+          </a>
+          <a class="food-card" href="menu.html#Cuisine internationale">
+            <img src="photo/IMG-20261122-WA0011.jpg" alt="Plat de pâtes">
+            <span><b>&#127758;</b> Cuisine internationale</span>
+          </a>
+          <a class="food-card" href="menu.html#Grillades">
+            <img src="photo/IMG-20261122-WA0058.jpg" alt="Grillades">
+            <span><b>&#128293;</b> Grillades</span>
+          </a>
+          <a class="food-card" href="menu.html#Plats spéciaux">
+            <img src="photo/IMG-20261122-WA0061 (1).jpg" alt="Riz et accompagnements">
+            <span><b>&#11088;</b> Plats spéciaux</span>
+          </a>
+        </div>
+        <aside class="reservation-card" id="reservation">
+          <div class="card-hat">&#129379;</div>
+          <p class="script">Bon repas,<br> bonne ambiance !</p>
+          <a class="btn btn-gold" href="#contact">Réserver maintenant <span>&#8594;</span></a>
+        </aside>
+      </div>
+    </section>
+
+    <section class="about section" id="apropos">
+      <div class="about-image">
+
+        <img src="photo/IMG-20261122-WA0002 (1).jpg" width="500" height="300" alt="">
+      </div>
+      <div class="about-copy">
+        <p class="eyebrow">BIENVENUE CHEZ PAMOJA</p>
+        <h2>La passion du goût,<br><em>le plaisir du partage.</em></h2>
+        <p>Chez Pamoja Restaurant, nous réunissons les saveurs africaines et les inspirations du monde dans une ambiance
+          chaleureuse. Chaque plat est préparé avec soin pour vous offrir un moment gourmand et convivial.</p>
+        <a class="btn btn-gold" href="#contact">En savoir plus <span>&#8594;</span></a>
+      </div>
+    </section>
+    <!-- adresse -->
+
+    <section class="contact section" id="contact">
+      <address class="section-heading"><span></span>
+        <div>
+          <h2>Contact & réservation</h2>
+          <p>Nous serons heureux de vous accueillir.</p>
+        </div><span></span>
+      </address>
+      <div class="contact-box">
+        <div><strong>&#128205; Adresse</strong>
+          <strong>Pamoja Restaurant</strong><br>
+          14, Avenue tombalbaye, Gombe <br>
+          Kinshasa, République démocratique du Congo <br>
+        </div>
+        <div>
+          <strong>&#9742; contact</strong>
+          <div class="contact-info">
+            <p>
+              <a href="https//wa.me/243999275743?text=Bonjour Pamoja restaurant ! J'aimerais passer demander des information." target="_blank" rel="noopener noreferrer">WhatsApp</a>
+            </p>
+            <p>
+              <a href="mailto:patiencebitha094@gmail.com">Contactez-nous par E-mail</a>
+            </p>
+          </div>
+          
+        </div>
+        <div><strong>&#128338; Horaires</strong>
+          <p>Tous les jours, de 08h à 23h</p>
+        </div>
+      </div>
+      <form class="reservation-form" id="reservationForm">
+        <h3>Demander une réservation</h3>
+        <div class="form-grid">
+          <label>Votre nom<input type="text" name="nom" placeholder="Nom complet" required></label>
+          <label>Téléphone<input type="tel" name="telephone" placeholder="+243..." required></label>
+          <label>Date<input type="date" name="date" id="dateReservation" required></label>
+          <label>Heure<input type="time" name="heure" required></label>
+          <label>Nombre de personnes<select name="personnes">
+              <option>1 personne</option>
+              <option selected>2 personnes</option>
+              <option>3 personnes</option>
+              <option>4 personnes</option>
+              <option>5 personnes ou plus</option>
+            </select></label>
+        </div>
+        <button class="btn btn-gold" type="submit">Envoyer la demande ➜</button>
+        <p class="form-message" id="formMessage" role="status"></p>
+      </form>
+    </section>
+
+    <section class="reviews section" id="avis">
+      <p class="eyebrow">VOTRE SATISFACTION, NOTRE PRIORITÉ</p>
+      <h2>Un moment à partager</h2>
+      <p>De bons plats, un accueil chaleureux et une ambiance agréable : toute l'équipe de Pamoja vous souhaite la
+        bienvenue.</p>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand" href="#accueil">
+      <span class="brand-icon">&#127869;</span>
+      <span class="brand-name">Pamoja<small>Restaurant</small></span>
+    </a>
+    <p>&laquo; Saveurs du monde, chaleur africaine »</p>
+    <small>&copy; <span id="year"></span> Pamoja Restaurant. Tous droits réservés.</small>
+  </footer>
+
+  <script src=""></script>
+</body>
+
+</html>

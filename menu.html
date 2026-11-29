@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notre Menu - Pamoja Restaurant | Kinshasa</title>
+    <link rel="stylesheet" href="style (1).css">
+
+</head>
+
+<body>
+
+    <div class="top-bar">
+        <div class="top-bar-left">
+            <span>&#128205; Kinshasa, RDC</span>
+            <span class="divider">|</span>
+            <span>&#128338; Ouvert tous les jours : 08h - 23h</span>
+        </div>
+        <div class="top-bar-right">
+            <a href="/index.html">Acceuil</a>
+
+        </div>
+    </div>
+
+    <!-- barre de navigation -->
+    <header>
+        <a href="menu.html" class="logo">
+            <span class="logo-icon">&#127869;</span>
+            <div class="logo-text">
+                <h1>Pamoja</h1>
+                <span>Restaurant</span>
+            </div>
+        </a>
+
+        <!-- case à cocher invisible -->
+        <input type="checkbox" id="menuToggle" class="menu-check">
+        <label for="menuToggle" class="menu-toggle" arial-label="Ouvrir le menu">&#9776</label>
+
+        <!-- les liens -->
+        <nav class="main-nav" id="mainNav">
+            <a href="/index.html">Accueil</a>
+            <a href="menu.html" class="active">Notre Menu</a>
+            <div class="header-actions">
+                <button class="cart-btn" onclick="toggleCart()">
+                    &#128722; Panier (<span id="cartCount">0</span>)
+                </button>
+                <a href="#reservation" class="btn-gold">&#128276; Réserver une table</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- contenu principal -->
+    <main>
+        <section class="menu-hero">
+
+            <!-- présentation -->
+            <span class="script-title">Saveurs du monde, chaleur africaine</span>
+            <!-- titre -->
+            <h2>Notre Menu Complet</h2>
+            <p>Découvrez nos 30 créations culinaires alliant la richesse authentique de la gastronomie congolaise et
+                africaine aux grands classiques internationaux.</p>
+        </section>
+
+        <!-- présentation en détails -->
+        <div class="features-bar">
+            <div class="feature-item">
+                <span class="feature-icon">&#127869;</span>
+                <div>
+                    <h4>Plats vari&eacute;s</h4>
+                    <span>Africains &amp; Internationaux</span>
+                </div>
+            </div>
+            <div class="feature-item">
+                <span class="feature-icon">&#128142;</span>
+                <div>
+                    <h4>Qualit&eacute; garantie</h4>
+                    <span>Fraîcheur et goût unique</span>
+                </div>
+            </div>
+            <div class="feature-item">
+                <span class="feature-icon">&#129386;</span>
+                <div>
+                    <h4>Cadre agréable</h4>
+                    <span>Convivial et moderne</span>
+                </div>
+            </div>
+            <div class="feature-item">
+                <span class="feature-icon">&#129386;</span>
+                <div>
+                    <h4>Service exceptionnel</h4>
+                    <span>Avec sourire</span>
+                </div>
+            </div>
+        </div>
+
+        <section class="menu-controls">
+            <div class="section-heading">
+                <h3>Notre univers culinaire</h3>
+                <p>Une cuisine riche et variée pour tous les goûts !</p>
+            </div>
+
+            <div class="controls-wrapper">
+                <div class="search-box">
+                    <span class="search-icon">&#128269;</span>
+                    <input type="text" id="searchInput"
+                        placeholder="Rechercher parmi nos 30 plats (ex: Moambe, Ntaba, Burger...)">
+                </div>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">Tout le menu (30)</button>
+                    <button class="filter-btn" data-filter="africaine"><a
+                            href="#Rafrechisement">Rafrechisement</a></button>
+                    <button class="filter-btn" data-filter="internationale"><a href="#grillades">Grillades</a></button>
+                    <button class="filter-btn" data-filter="grillades"><a href="#Cuisine internationale">Cuisine
+                            internationale</a></button>
+                    <button class="filter-btn" data-filter="speciaux"><a href="#Plats spéciaux">Plats spéciaux</a>
+                        (7)</button>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- section Rafrechisement -->
+        <section class="menu-container" id="Rafrechisement">
+            <div class="menu-grid" id="menuGrid">
+
+                <article class="dish-card" data-category="africaine">
+                    <div class="dish-img-wrapper">
+                        <img src="photo/IMG-20261122-WA0001 (1).jpg" alt="jus  d'orange">
+                        <span class="category-badge">Rafrechisement</span>
+                        <span class="price-tag">3 $</span>
+                    </div>
+                    <div class="dish-info">
+                        <div>
+                            <h3>1. Jus d'orange</h3>
+                            <p>Jus naturelles en base d'orange c'est vraiment delicieux.</p>
+                        </div>
+                        <button class="order-btn" onclick="addToCart('Jus orange', 3)">+ Ajouter au panier</button>
+                    </div>
+                </article>
+
+                <article class="dish-card" data-category="africaine">
+                    <div class="dish-img-wrapper">
+                        <img src="photo/IMG-20261122-WA0002 (1).jpg" alt="Jus d'ananas">
+                        <span class="category-badge">Rafrechisement</span>
+                        <span class="price-tag">3 $</span>
+                    </div>
+                    <div class="dish-info">
+                        <div>
+                            <h3>2. Jus d'ananas</h3>
+                            <p>une boisson sucré en base d'ananas pour votre idrataction.</p>
+                        </div>
+                        <button class="order-btn" onclick="addToCart('Jus annas', 3)">+ Ajouter au panier</button>
+                    </div>
+                </article>
+
+                <article class="dish-card" data-category="africaine">
+                    <div class="dish-img-wrapper">
+                        <img src="photo/IMG-20261122-WA0007 (1).jpg" alt="Jus de passion">
+                        <span class="category-badge">Rafrechisement</span>
+                        <span class="price-tag">3 $</span>
+                    </div>
+                    <div class="dish-info">
+                        <div>
+                            <h3>3. jus de passion</h3>
+                            <p>La passion est a votre porte pour votre afrechisement .</p>
+                        </div>
+                        <button class="order-btn" onclick="addToCart('Jus de passion', 3)">+ Ajouter au panier</button>
+                    </div>
+                </article>
+
+                <article class="dish-card" data-category="africaine">
+                    <div class="dish-img-wrapper">
+                        <img src="photo/IMG-20261122-WA0008 (1).jpg" alt="Milkhake">
+                        <span class="category-badge">Rafrechisement</span>
+                        <span class="price-tag">5 $</span>
+                    </div>
+                    <div class="dish-info">
+                        <div>
+                            <h3>4. Milkshake</h3>
+                            <p> Boissons de milkshake de bon saveur.</p>
+                        </div>
+                        <button class="order-btn" onclick="addToCart('Milkhake', 5)">+ Ajouter au panier</button>
+                    </div>
+                </article>
+
+                <article class="dish-card" data-category="africaine">
+                    <div class="dish-img-wrapper">
+                        <img src="photo/IMG-20261122-WA0010.jpg" alt="Cocktail maison sans alcool">
+                        <span class="category-badge">Rafrechisement</span>
+                        <span class="price-tag">5 $</span>
+                    </div>
+                    <div class="dish-info">
+                        <div>
+                            <h3>5. Cocktail maison sans alcool</h3>
+                            <p> Nouveaux formule top 10 sans alcool pour votre santé.</p>
+                        </div>
+                        <button class="order-btn" onclick="addToCart('Cocktail maison sans alcool', 5)">+ Ajouter au
+                            panier</button>
+                    </div>
+                </article>
+
+                <article class="dish-card" data-category="africaine">
+                    <div class="dish-img-wrapper">
+                        <img src="photo/IMG-20261122-WA0011.jpg" alt="Café">
+                        <span class="category-badge">Rafrechisement</span>
+                        <span class="price-tag">5 $</span>
+                    </div>
+                    <div class="dish-info">
+                        <div>
+                            <h3>6. Cafe</h3>
+                            <p>Resente l'homme que vous éte martinique show.</p>
+                        </div>
+                        <button class="order-btn" onclick="addToCart('Café', 5)">+ Ajouter au panier</button>
+                    </div>
+                </article>
+
+                <article class="dish-card" data-category="africaine">
+                    <div class="dish-img-wrapper">
+                        <img src="photo/IMG-20261122-WA0013 (1).jpg" alt="Thé">
+                        <span class="category-badge">Rafrechisement</span>
+                        <span class="price-tag">2 $</span>
+                    </div>
+                    <div class="dish-info">
+                        <div>
+                            <h3>7. Thé show</h3>
+                            <p>Bougez votre corps avant de travail .</p>
+                        </div>
+                        <button class="order-btn" onclick="addToCart('Thé', 2)">+ Ajouter au panier</button>
+                    </div>
+                </article>
+
+                <article class="dish-card" data-category="africaine">
+                    <div class="dish-img-wrapper">
+                        <img src="photo/IMG-20261122-WA0014 (1).jpg" alt="Citronnade fraiche">
+                        <span class="category-badge">Rafrechisement</span>
+                        <span class="price-tag">4 $</span>
+                    </div>
+                    <div class="dish-info">
+                        <div>
+                            <h3>8. Citronnade fraiche</h3>
+                            <p>Goute la saveur avec passions .</p>
+                        </div>
+                        <button class="order-btn" onclick="addToCart('Citronnade fraiche', 4)">+ Ajouter au
+                            panier</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- section grillades -->
+
+        <section class="menu-container" id="grillades">
+            <div class="menu-grid" id="menuGrid">
+                <article class="dish-card" data-category="grillades">
+                    <div class="dish-img-wrapper">
+                        <img src="photo/IMG-20261122-WA0015 (1).jpg" alt="Ntaba (Chèvre Grillée de Kin)">
+                        <span class="category-badge">Grillades</span>
+                        <span class="price-tag">20 $</span>
+                    </div>
+                    <div class="dish-info">
+                        <div>
+                            <h3>9. Ntaba (Chèvre Grillée de Kin)</h3>
+                            <p>Morceaux de chèvre marinés 24h aux épices secrètes, grillés au charbon de bois avec
+                                bananes
+                                plantains
+                                frites.</p>
+                        </div>
+                        <button class="order-btn" onclick="addToCart('Ntaba (Chèvre Grillée de Kin)', 20)">+ Ajouter au
+                            panier</button>
+                    </div>
+                </article>
+
+                <article class="dish-card" data-category="grillades">
+                    <div class="dish-img-wrapper">
+                        <img src="photo/IMG-20261122-WA0016 (1).jpg" alt="Poulet Mayo Authentique">
+                        <span class="category-badge">Grillades</span>
+                        <span class="price-tag">19 $</span>
+                    </div>
+                    <div class="dish-info">
+                        <div>
+                            <h3>10. Poulet Mayo Authentique</h3>
+                            <p>Demi-poulet braisé au feu de bois puis nappé de mayonnaise maison, oignons, tomates et
+                                piment
+                                doux en
+                                papillote.</p>
+                        </div>
+                        <button class="order-btn" onclick="addToCart('Poulet Mayo Authentique', 19)">+ Ajouter au
+                            panier</button>
+                    </div>
+                </article>
+
+                <article class="dish-card" data-category="grillades">
+                    <div class="dish-img-wrapper">
+                        <img src="photo/IMG-20261122-WA0017.jpg" alt="Entrecôte de Bœuf Maturée">
+                        <span class="category-badge">Grillades</span>
+                        <span class="price-tag">25 $</span>
+                    </div>
+                    <div class="dish-info">
+                        <div>
+                            <h3>11. Entrecôte de Bœuf Maturée</h3>
+                            <p>Pièce de bœuf de 300g grillée à votre convenance, sauce au poivre vert de Madagascar et
+                                frites
+                                maison.</p>
+                        </div>
+                        <button class="order-btn" onclick="addToCart('Entrecôte de Bœuf Maturée', 25)">+ Ajouter au
+                            panier</button>
+                    </div>
+                </article>
+
+                <article class="dish-card" data-category="grillades">
+                    <div class="dish-img-wrapper">
+                        <img src="photo/IMG-20261122-WA0019.jpg" alt="Travers de Porc Laqués au Miel">
+                        <span class="category-badge">Grillades</span>
+                        <span class="price-tag">21 $</span>
+                    </div>
+                    <div class="dish-info">
+                        <div>
+                            <h3>12. Travers de Porc Laqués au Miel</h3>
+                            <p>Ribs de porc fondants caramélisés au miel sauvage et sauce barbecue fumée, servis avec
+                                épis
+                                de maïs
+                                grillés.</p>
+                        </div>
+                        <button class="order-btn" onclick="addToCart('Travers de Porc Laqués au Miel', 21)">+ Ajouter au
+                            panier</button>
+                    </div>
+                </article>
+
+                <article class="dish-card" data-category="grillades">
+                    <div class="dish-img-wrapper">
+                        <img src="photo/IMG-20261122-WA0021.jpg" alt="Brochettes Mixtes du Chef">
+                        <span class="category-badge">Grillades</span>
+                        <span class="price-tag">18 $</span>
+                    </div>
+                    <div class="dish-info">
+                        <div>
+                            <h3>13. Brochettes Mixtes du Chef</h3>
+                            <p>Assortiment de brochettes de filet de bœuf, poulet et poivrons grillés, accompagnées de
+                                pommes
+                                sautées.</p>
+                        </div>
+                        <button class="order-btn" onclick="addToCart('Brochettes Mixtes du Chef', 18)">+ Ajouter au
+                            panier</button>
+                    </div>
+                </article>
+
+                <article class="dish-card" data-category="grillades">
+                    <div class="dish-img-wrapper">
+                        <img src="photo/IMG-20261122-WA0021.jpg" alt="Tilapia Entier Braisé">
+                        <span class="category-badge">Grillades</span>
+                        <span class="price-tag">17 $</span>
+                    </div>
+                    <div class="dish-info">
+                        <div>
+                            <h3>14. Tilapia Entier Braisé</h3>
+                            <p>Tilapia frais grillé à la flamme, badigeonné d'huile d'ail et persil, servi avec alloco
+                                et
+                                sauce
+                                verte pimentée.</p>
+                        </div>
+                        <button class="order-btn" onclick="addToCart('Tilapia Entier Braisé', 17)">+ Ajouter au
+                            panier</button>
+                    </div>
+                </article>
+
+                <article class="dish-card" data-category="grillades">
+                    <div class="dish-img-wrapper">
+                        <img src="photo/IMG-20261122-WA0022.jpg" alt="Côtelettes d'Agneau au Romarin">
+                        <span class="category-badge">Grillades</span>
+                        <span class="price-tag">24 $</span>
+                    </div>
+                    <div class="dish-info">
+                        <div>
+                            <h3>15. Côtelettes d'Agneau au Romarin</h3>
+                            <p>Carré d'agneau grillé aux herbes de Provence, accompagné de légumes rôtis et purée de
+                                pommes
+                                de terre
+                                à l'huile d'olive.</p>
+                        </div>
+                        <button class="order-btn" onclick="addToCart('Côtelettes d\'Agneau au Romarin', 24)">+ Ajouter
+                            au
+                            panier</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+
+        <!-- Cuisine internationale -->
+        <section class="menu-container" id="Cuisine internationale">
+            <div class="menu-grid" id="menuGrid">
+                <article class="dish-card" data-category="internationale">
+                    <div class="dish-img-wrapper">
+                        <img src="photo/IMG-20261122-WA0059.jpg" alt="Poulet frit">
+                        <span class="category-badge">Cuisine internationale</span>
+                        <span class="price-tag">25 $</span>
+                    </div>
+                    <div class="dish-info">
+                        <div>
+                            <h3>16. Poulet frit</h3>
+                            <p>Poulet braisée avec un feu constant un delice pour les papilles igustative.</p>
+                        </div>
+                        <button class="order-btn" onclick="addToCart('Poulet frit', 25)">+ Ajouter au panier</button>
+                    </div>
+                </article>
+
+                <article class="dish-card" data-category="internationale">
+                    <div class="dish-img-wrapper">
+                        <img src="photo/IMG-20261122-WA0035.jpg" alt="Pomme de terre sauter">
+                        <span class="category-badge">Cuisine internationale</span>
+                        <span class="price-tag">15 $</span>
+                    </div>
+                    <div class="dish-info">
+                        <div>
+                            <h3>17. Pomme de terre sauter</h3>
+                            <p>Pomme de terre sauter à la poile avec de lui d'olive d'une saveur exotique, de quoi
+                                satisfaire les
+                                gourmet.</p>
+                        </div>
+                        <button class="order-btn" onclick="addToCart('Pomme de terre sauter', 15)">+ Ajouter au
+                            panier</button>
+                    </div>
+                </article>
+
+                <article class="dish-card" data-category="internationale">
+                    <div class="dish-img-wrapper">
+                        <img src="photo/IMG-20261122-WA0030.jpg" alt="Riz Chinoise">
+                        <span class="category-badge">Cuisine internationale</span>
+                        <span class="price-tag">5$</span>
+                    </div>
+                    <div class="dish-info">
+                        <div>
+                            <h3>18. Riz chinois</h3>
+                            <p>Riz d'origine chinoise pour satisfaire les connaisseur.</p>
+                        </div>
+                        <button class="order-btn" onclick="addToCart('Riz chinois', 5)">+ Ajouter au panier</button>
+                    </div>
+                </article>
+
+                <article class="dish-card" data-category="internationale">
+                    <div class="dish-img-wrapper">
+                        <img src="photo/IMG-20261122-WA0060.jpg" alt="Brochette de viande">
+                        <span class="category-badge">Cuisine internationale</span>
+                        <span class="price-tag">15$</span>
+                    </div>
+                    <div class="dish-info">
+                        <div>
+                            <h3>19. Brochette de viande</h3>
+                            <p>Brochette de viande grillés, croûtons dorés à l'ail, parmesan affiné et sauce César
+                                crémeuse.
+                            </p>
+                        </div>
+                        <button class="order-btn" onclick="addToCart('Brochette de viande', 15)">+ Ajouter au
+                            panier</button>
+                    </div>
+                </article>
+
+                <article class="dish-card" data-category="internationale">
+                    <div class="dish-img-wrapper">
+                        <img src="photo/IMG-20261122-WA0042.jpg" alt="Spaghetti boloniaise">
+                        <span class="category-badge">Cuisine internationale</span>
+                        <span class="price-tag">15 $</span>
+                    </div>
+                    <div class="dish-info">
+                        <div>
+                            <h3>20. Spaghetti boloniaise</h3>
+                            <p>Pâtes fraîches liées avec jaunes d'œufs fermiers Authentiques, viande de boeuf, pecorino
+                                romano,
+                                poivre noir concassé et pancetta croustillante.</p>
+                        </div>
+                        <button class="order-btn" onclick="addToCart('Tagliatelles Carbonara Authentiques', 15)">+
+                            Ajouter
+                            au
+                            panier</button>
+                    </div>
+                </article>
+
+                <article class="dish-card" data-category="internationale">
+                    <div class="dish-img-wrapper">
+                        <img src="photo/IMG-20261122-WA0061 (1).jpg" alt="Pavé de Saumon à l'Unilatérale">
+                        <span class="category-badge">Cuisine internationale</span>
+                        <span class="price-tag">24 $</span>
+                    </div>
+                    <div class="dish-info">
+                        <div>
+                            <h3>21. Pavé de Saumon à l'Unilatérale</h3>
+                            <p>Saumon snacké côté peau, sauce vierge aux agrumes, accompagné d'un risotto crémeux aux
+                                asperges
+                                vertes.</p>
+                        </div>
+                        <button class="order-btn" onclick="addToCart('Pavé de Saumon à l\'Unilatérale', 24)">+ Ajouter
+                            au
+                            panier</button>
+                    </div>
+                </article>
+
+                <article class="dish-card" data-category="internationale">
+                    <div class="dish-img-wrapper">
+                        <img src="photo/IMG-20261122-WA0056.jpg" alt="Poulet grillé">
+                        <span class="category-badge">Cuisine internationale</span>
+                        <span class="price-tag">23 $</span>
+                    </div>
+                    <div class="dish-info">
+                        <div>
+                            <h3>22. Poulet grillé</h3>
+                            <p>Poulet grillé, légumes croquants, huile de sésame grillé et sauce soja sucrée.</p>
+                        </div>
+                        <button class="order-btn" onclick="addToCart('Poulet grillés', 23)">+ Ajouter au panier</button>
+                    </div>
+                </article>
+
+                <article class="dish-card" data-category="internationale">
+                    <div class="dish-img-wrapper">
+                        <img src="photo/IMG-20261122-WA0056.jpg" alt="Filet Mignon Sauce Champignons">
+                        <span class="category-badge">Cuisine internationale</span>
+                        <span class="price-tag">27 $</span>
+                    </div>
+                    <div class="dish-info">
+                        <div>
+                            <h3>23. Filet Mignon Sauce Champignons</h3>
+                            <p>Tournedos de filet de bœuf ultra-tendre, réduction forestière aux champignons de Paris et
+                                gratin
+                                dauphinois.</p>
+                        </div>
+                        <button class="order-btn" onclick="addToCart('Filet Mignon Sauce Champignons', 27)">+ Ajouter au
+                            panier</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+
+        <!-- section Plats spéciaux -->
+        <section class="menu-container" id="Plats spéciaux">
+            <div class="menu-grid" id="menuGrid">
+                <article class="dish-card" data-category="speciaux">
+                    <div class="dish-img-wrapper">
+                        <img src="photo/IMG-20261122-WA0055.jpg" alt="Le Grand Plateau Royal Pamoja">
+                        <span class="category-badge">Plats spéciaux</span>
+                        <span class="price-tag">45 $</span>
+                    </div>
+                    <div class="dish-info">
+                        <div>
+                            <h3>24. Le Grand Plateau Royal Pamoja</h3>
+                            <p>Festin pour 2 personnes : Ntaba, poulet braisé, brochettes de bœuf, bananes plantains,
+                                frites,
+                                chikwangue et 3 sauces.</p>
+                        </div>
+                        <button class="order-btn" onclick="addToCart('Le Grand Plateau Royal Pamoja', 45)">+ Ajouter au
+                            panier</button>
+                    </div>
+                </article>
+
+                <article class="dish-card" data-category="speciaux">
+                    <div class="dish-img-wrapper">
+                        <img src="photo/IMG-20261122-WA0058.jpg" alt="Poulet mayo">
+                        <span class="category-badge">Plats spéciaux</span>
+                        <span class="price-tag">28 $</span>
+                    </div>
+                    <div class="dish-info">
+                        <div>
+                            <h3>25. Poulet mayo</h3>
+                            <p>Poulet mayo, gingembre, servies avec chikwangue.</p>
+                        </div>
+                        <button class="order-btn" onclick="addToCart('Poulet mayo', 28)">+ Ajouter au panier</button>
+                    </div>
+                </article>
+
+                <article class="dish-card" data-category="speciaux">
+                    <div class="dish-img-wrapper">
+                        <img src="photo/IMG-20261122-WA0056.jpg" alt="Dinde Fusion Kin-Dakar">
+                        <span class="category-badge">Plats spéciaux</span>
+                        <span class="price-tag">20 $</span>
+                    </div>
+                    <div class="dish-info">
+                        <div>
+                            <h3>26. Dinde Fusion Kin-Dakar</h3>
+                            <p>Création végétarienne gourmande : quinoa, avocat frais, bananes plantains rôties, patates
+                                douces et
+                                houmous épicé.</p>
+                        </div>
+                        <button class="order-btn" onclick="addToCart('Dinde Fusion Kin-Dakar', 20)">+ Ajouter au
+                            panier</button>
+                    </div>
+                </article>
+
+                <article class="dish-card" data-category="speciaux">
+                    <div class="dish-img-wrapper">
+                        <img src="photo/IMG-20261122-WA0059.jpg" alt="Dinde braissé Kin-Dakar">
+                        <span class="category-badge">Plats spéciaux</span>
+                        <span class="price-tag">26 $</span>
+                    </div>
+                    <div class="dish-info">
+                        <div>
+                            <h3>27.Dinde braissé Kin-Dakar </h3>
+                            <p>Dinde braissé cuite à basse température aux épices douces africaines, jus réduit corsé et
+                                mousseline
+                                de manioc.</p>
+                        </div>
+                        <button class="order-btn" onclick="addToCart('Dinde braissé Kin-Dakar', 26)">+ Ajouter au
+                            panier</button>
+                    </div>
+                </article>
+
+                <article class="dish-card" data-category="speciaux">
+                    <div class="dish-img-wrapper">
+                        <img src="photo/IMG-20261122-WA0057.jpg" alt="Paella Royale du Dimanche">
+                        <span class="category-badge">Plats spéciaux</span>
+                        <span class="price-tag">25 $</span>
+                    </div>
+                    <div class="dish-info">
+                        <div>
+                            <h3>28. Paella Royale du Dimanche</h3>
+                            <p>Poisson mijoté dans un bouillon de crustacés avec calamars, moules, crevettes, chorizo et
+                                morceaux de
+                                poulet.</p>
+                        </div>
+                        <button class="order-btn" onclick="addToCart('Paella Royale du Dimanche', 25)">+ Ajouter au
+                            panier</button>
+                    </div>
+                </article>
+
+                <article class="dish-card" data-category="speciaux">
+                    <div class="dish-img-wrapper">
+                        <img src="photo/IMG-20261122-WA0046.jpg" alt="PIZZA Multi-saisons">
+                        <span class="category-badge">Plats spéciaux</span>
+                        <span class="price-tag">15 $</span>
+                    </div>
+                    <div class="dish-info">
+                        <div>
+                            <h3>29. PIZZA Multi-saisons</h3>
+                            <p>Cœur coulant au peperonie pur d'origine italienne, servi tiède avec un sorbet artisanal à
+                                la
+                                modzarela.</p>
+                        </div>
+                        <button class="order-btn" onclick="addToCart('PIZZA Multi-saisons', 15)">+ Ajouter au
+                            panier</button>
+                    </div>
+                </article>
+
+                <article class="dish-card" data-category="speciaux">
+                    <div class="dish-img-wrapper">
+                        <img src="photo/IMG-20261122-WA0040.jpg" alt="Viande achée">
+                        <span class="category-badge">Plats spéciaux</span>
+                        <span class="price-tag">15 $</span>
+                    </div>
+                    <div class="dish-info">
+                        <div>
+                            <h3>30. Viande achée</h3>
+                            <p>Viande mexicaine servie sur un lit de lettus.</p>
+                        </div>
+                        <button class="order-btn" onclick="addToCart('Viande achée', 15)">+ Ajouter au panier</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+
+        <!-- commande -->
+        <div class="cart-modal" id="cartModal">
+            <div>
+                <div class="cart-header">
+                    <h3>Votre Commande</h3>
+                    <button class="close-cart" onclick="toggleCart()">&times;</button>
+                </div>
+                <div class="cart-items" id="cartItems">
+                    <p class="empty-cart-msg">Votre panier est vide.</p>
+                </div>
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <span>Total :</span>
+                    <span id="cartTotal">0 $</span>
+                </div>
+                <button class="btn-gold full-width" onclick="sendWhatsAppOrder()">
+                    Commander sur WhatsApp
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <footer class="cta-banner" id="reservation">
+        <div class="cta-text">
+            <h3>Bon repas, bonne ambiance !</h3>
+            <p>Envie de déguster ces plats sur place dans un cadre chaleureux à Kinshasa ?</p>
+        </div>
+        <a href="tel:+243971234567" class="btn-gold">Réserver maintenant &rarr;</a>
+    </footer>
+
+
+</body>
+
+</html>
