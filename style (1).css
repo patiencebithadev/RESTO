@@ -550,25 +550,6 @@ nav a:hover, nav a.active {
     text-align: center;
     margin-top: 30px;
 }
-/* 
-.cart-item-title {
-    font-size: 0.9rem;
-    font-weight: 500;
-}
-
-.cart-item-price {
-    color: var(--gold);
-    font-size: 0.85rem;
-} */
-
-/* .remove-item {
-    background: none;
-    border: none;
-    color: #ff5252;
-    cursor: pointer;
-    font-size: 1.1rem;
-    font-weight: bold;
-} */
 
 .cart-footer {
     border-top: 1px solid #333;
