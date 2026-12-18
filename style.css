@@ -32,6 +32,7 @@ header {
 
 }
 
+/* icone et nom */
 .nav-wrap {
     max-width: 1240px;
     min-height: 78px;
@@ -57,7 +58,7 @@ header {
     color: #fff;
 }
 
-.brand-name {
+.brand-nom {
     font-family: "Playfair Display", serif;
     font-size: 29px;
     font-weight: 800;
@@ -65,7 +66,7 @@ header {
     text-shadow: 0 2px 9px #b87900
 }
 
-.brand-name small {
+.brand-nom small {
     display: block;
     color: #fff;
     font-family: Georgia, serif;
@@ -73,12 +74,13 @@ header {
     text-align: center;
     font-weight: 600;
 }
-/* cache le checkbox */
+/* menu hamburger */
 .menu-check{
     display: none;
 }
 
 
+/* navigation */
 .main-nav {
     display: flex;
     align-items: center;
@@ -464,9 +466,9 @@ header {
 }
 
 .about-image {
-    min-height: 290px;
+    min-height: 200px;
     border-radius: 18px;
-    background: url("https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1000&q=85") center/cover;
+    /* background: url("https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1000&q=85") center/cover; */
     box-shadow: 14px 14px 0 #e7c36c;
 }
 
@@ -798,11 +800,21 @@ footer>small {
 
     .about {
         grid-template-columns: 1fr;
-        gap: 30px;
+        gap: 20px;
+        padding: 0 15px 40px;
     }
 
     .about-image {
         min-height: 220px;
+        width: 100%;
+        height: 220px;
+        border-radius: 15px;
+        box-shadow: 6px 6px 0 #e7c36c;
+    }
+    .about-image img{
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
     }
 
     .about h2 {
